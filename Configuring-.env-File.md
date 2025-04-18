@@ -12,4 +12,12 @@ DEFAULT_CONFIG_PATH=
 # Language to detect by analyzer
 LANGUAGE=
 ```
-If `.env` not set default values will be used.
+If `.env` not set default values will be used:
+```
+TARGET="https://api.openai.com"
+REDIS_URL="redis://localhost:6379"
+ENTITY_TTL=600
+DEFAULT_CONFIG_PATH="anontex/languages-config.yml"
+LANGUAGE="en"
+```
+
